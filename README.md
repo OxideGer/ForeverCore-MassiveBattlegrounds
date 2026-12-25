@@ -25,13 +25,18 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## What it needs
 
-- One core hook from [pull request 676](https://github.com/Karrz1/ForeverCore/pull/676). No other module, no add-on and no database changes
+- A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [battleground-team-size](https://github.com/OxideGer/ForeverCore/tree/hooks/battleground-team-size)
+- With PlayerbotV2: the branch [battleground-fill-40](https://github.com/OxideGer/ForeverCore/tree/bots/battleground-fill-40), or bots fill only 36 places a side
+- No other module, no add-on and no database changes
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src` and `tests` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-MassiveBattlegrounds.git src/modules/MassiveBattlegrounds
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -55,7 +60,7 @@ Tested with bots and with the game client on a beta server. Not tested: a full m
 
 ## More details
 
-- [MassiveBattlegrounds](src/modules/MassiveBattlegrounds/README.md)
+- [MassiveBattlegrounds](docs/DETAILS.md)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
