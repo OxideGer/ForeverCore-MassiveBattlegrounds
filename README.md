@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Massive Battlegrounds" width="860">
+
 # Massive Battlegrounds
 
 **Up to 40 against 40 in Warsong Gulch and Arathi Basin.**
